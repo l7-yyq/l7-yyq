@@ -1,16 +1,34 @@
-## Hi there 👋
+## 🧭 About Me
 
-<!--
-**l7-yyq/l7-yyq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🎓 Student @ **Hangzhou Dianzi University (HDU)**, Class of 2029
+- 💻 Focusing on **Java backend development**
+- 🌱 Currently learning **Spring / MySQL / Redis**
+- 📝 Writing notes on [CSDN · l7_yuqi](https://blog.csdn.net/l7_yuqi)
+- 💬 WeChat: `l7_yyq` · Email: [yangyiqi2029@outlook.com](mailto:yangyiqi2029@outlook.com)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Tech Learning
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
+
+---
+
+## 📫 Find Me
+
+| | |
+| --- | --- |
+| ✉️ Email | [yangyiqi2029@outlook.com](mailto:yangyiqi2029@outlook.com) |
+| 💬 WeChat | `l7_yyq` |
+| 📝 Blog | [blog.csdn.net/l7_yuqi](https://blog.csdn.net/l7_yuqi) |
+| 🐙 GitHub | [@l7-yyq](https://github.com/l7-yyq) |
+
+Thanks for stopping by — welcome to chat anytime ✨
