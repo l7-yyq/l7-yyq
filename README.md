@@ -22,6 +22,14 @@
 
 ---
 
+## 🤝 Open Source Contributions
+
+| Repository | About | Contribution |
+| --- | --- | --- |
+| [Anionex/banana-slides](https://github.com/Anionex/banana-slides) | AI-native slide generator — turn ideas, outlines, or materials into editable PPT decks | [#688](https://github.com/Anionex/banana-slides/pull/688) — lazy-load preview sidebar thumbnails |
+
+---
+
 ## 📫 Find Me
 
 | | |
