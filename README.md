@@ -26,7 +26,7 @@
 
 | Repository | About | Contribution |
 | --- | --- | --- |
-| [Anionex/banana-slides](https://github.com/Anionex/banana-slides) | AI-native slide generator — turn ideas, outlines, or materials into editable PPT decks | [#688](https://github.com/Anionex/banana-slides/pull/688) — lazy-load preview sidebar thumbnails<br>[#691](https://github.com/Anionex/banana-slides/pull/691) — 7-day template PDF retention cleanup and re-split |
+| [Anionex/banana-slides](https://github.com/Anionex/banana-slides) | AI-native slide generator — turn ideas, outlines, or materials into editable PPT decks | [#688](https://github.com/Anionex/banana-slides/pull/688) — lazy-load preview sidebar thumbnails<br>[#691](https://github.com/Anionex/banana-slides/pull/691) — 7-day template PDF retention cleanup and re-split<br>[#698](https://github.com/Anionex/banana-slides/pull/698) — feed latest QC reject feedback into the next image generate |
 
 ---
 
