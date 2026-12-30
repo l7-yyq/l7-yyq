@@ -26,6 +26,7 @@
 
 | Repository | About | Contribution |
 | --- | --- | --- |
+| [alibaba/nacos](https://github.com/alibaba/nacos) | Dynamic service discovery, configuration and service management platform | [#16242](https://github.com/alibaba/nacos/pull/16242) — fix duplicate Prompt listener callback on first subscribe |
 | [alibaba/spring-ai-alibaba](https://github.com/alibaba/spring-ai-alibaba) | Agentic AI Framework for Java Developers | [#5386](https://github.com/alibaba/spring-ai-alibaba/pull/5386) — support primitive array indexing in TemplateTransformNode |
 | [Anionex/banana-slides](https://github.com/Anionex/banana-slides) | AI-native slide generator — turn ideas, outlines, or materials into editable PPT decks | [#688](https://github.com/Anionex/banana-slides/pull/688) — lazy-load preview sidebar thumbnails<br>[#691](https://github.com/Anionex/banana-slides/pull/691) — 7-day template PDF retention cleanup and re-split<br>[#698](https://github.com/Anionex/banana-slides/pull/698) — feed latest QC reject feedback into the next image generate<br>[#700](https://github.com/Anionex/banana-slides/pull/700) — stop truncating MinerU image paths that can silently collide |
 
